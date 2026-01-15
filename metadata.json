@@ -1,0 +1,7 @@
+{
+  "name": "PexiAI - Your AI Research Assistant",
+  "description": "PexiAI is a modern AI platform designed to help students and researchers analyze PDFs, summarize documents, and generate high-quality academic reports using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
